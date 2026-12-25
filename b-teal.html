@@ -43,6 +43,24 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .sig:hover .sigd,.sig:focus-within .sigd{grid-template-rows:1fr;opacity:1}
 .sig:hover .sigi,.sig:focus-within .sigi{background:var(--acc);border-color:var(--acc)!important;color:#FFFFFF!important}
 .sig:hover .sigc,.sig:focus-within .sigc{transform:rotate(180deg);color:var(--acct)!important}
+.svc-mq{display:none}
+.hero-photo-m{display:none}
+@media (max-width: 640px){
+.svc-grid{display:none!important}
+.svc-mq{display:grid;gap:14px;margin:24px calc(-1 * clamp(20px, 4vw, 48px)) 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-t{display:flex;gap:14px;width:max-content;padding:4px 0}
+.mq-c{width:250px;flex:none;box-sizing:border-box}
+.mq-l .mq-t{animation:mqL 32s linear infinite}
+.mq-r .mq-t{animation:mqR 28s linear infinite}
+.mq:active .mq-t{animation-play-state:paused}
+.hero-in{min-height:0!important;display:block!important}
+.hero-text{padding:24px 0 170px!important}
+.hero-photo{display:none!important}
+.hero-photo-m{display:block!important;width:100%;height:340px;object-fit:cover;object-position:50% 30%;margin:16px 0 -12px;transform:translateX(-5%);-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent);mask-image:linear-gradient(180deg,#000 72%,transparent)}
+}
+@keyframes mqL{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 7px))}}
+@keyframes mqR{from{transform:translateX(calc(-50% - 7px))}to{transform:translateX(0)}}
+@media (prefers-reduced-motion: reduce){.mq{overflow-x:auto}.mq-t{animation:none!important}}
 .journey{position:relative}
 .jstick{padding:clamp(72px,8vw,112px) 0 40px}
 .jrail{overflow-x:auto;scroll-snap-type:x mandatory;padding:88px 0 32px;scrollbar-width:thin}
@@ -122,10 +140,11 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 
 <!-- HERO -->
 <div id="vrh" style="position: relative; overflow: hidden; background: {{ t.heroBg }}">
-<div style="position: relative; max-width: 1296px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; min-height: 820px; display: flex; align-items: center">
+<div class="hero-in" style="position: relative; max-width: 1296px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; min-height: 820px; display: flex; align-items: center">
 <div class="hero-text" style="position: relative; z-index: 2; max-width: 620px; padding: 56px 0 200px">
 <p class="r1" style="margin: 0 0 28px; display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)"><span style="width: 28px; height: 1px; background: var(--acct)"></span>Usluge za poduzetnike · cijela BiH</p>
 <h1 class="r2" style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">Pokrenite biznis <span style="color: var(--acct)">bez lutanja</span> od šaltera do <span style="white-space: nowrap">šaltera<span class="dot"></span></span></h1>
+<img class="hero-photo-m r3" src="img/osnivac.webp" alt="" aria-hidden="true">
 <p class="r3" style="margin: 28px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: var(--mut2)">Registracija, računovodstvo, banka, domena i web stranica — jedan kontakt vodi Vašu firmu kroz sve korake. Firmama koje već rade pomažemo da rastu i rade pametnije.</p>
 <div class="r3" style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px">
 <a href="#upitnik" class="btn btn-cta" style="display: inline-flex; align-items: center; gap: 10px; background: var(--cta); color: var(--oncta); padding: 17px 28px; border-radius: 999px; font-weight: 600; font-size: 16px">Odgovorite na 3 pitanja<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
@@ -304,7 +323,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 </sc-for>
 </ul>
 </div>
-<div style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
+<div class="svc-grid" style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
 <sc-for list="{{ services }}" as="c" hint-placeholder-count="9">
 <article class="svc" style="border: 1px solid var(--bd1); border-radius: 20px; padding: 32px; background: #FFFFFF; display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px">
@@ -315,6 +334,26 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 <p style="margin: 0; font-size: 16px; color: var(--mut)">{{ c.d }}</p>
 </article>
 </sc-for>
+</div>
+<div class="svc-mq" aria-label="Usluge">
+<div class="mq mq-l"><div class="mq-t">
+<sc-for list="{{ svcRow1 }}" as="c" hint-placeholder-count="10">
+<article class="mq-c" aria-hidden="{{ c.dup }}" style="border: 1px solid var(--bd1); border-radius: 18px; padding: 20px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: {{ t.svcChipBg }}; color: {{ t.svcChipFg }}; display: flex; align-items: center; justify-content: center; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ c.p1 }}"></path><path d="{{ c.p2 }}"></path><path d="{{ c.p3 }}"></path></svg></span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600; line-height: 1.3">{{ c.t }}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--mut)">{{ c.d }}</p>
+</article>
+</sc-for>
+</div></div>
+<div class="mq mq-r"><div class="mq-t">
+<sc-for list="{{ svcRow2 }}" as="c" hint-placeholder-count="10">
+<article class="mq-c" aria-hidden="{{ c.dup }}" style="border: 1px solid var(--bd1); border-radius: 18px; padding: 20px; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+<span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: {{ t.svcChipBg }}; color: {{ t.svcChipFg }}; display: flex; align-items: center; justify-content: center; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ c.p1 }}"></path><path d="{{ c.p2 }}"></path><path d="{{ c.p3 }}"></path></svg></span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600; line-height: 1.3">{{ c.t }}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--mut)">{{ c.d }}</p>
+</article>
+</sc-for>
+</div></div>
 </div>
 </div>
 </section>
@@ -579,6 +618,17 @@ class Component extends DCLogic {
       { label: 'Česta pitanja', href: '#pitanja' }
     ];
     const d = (i) => (open ? (0.28 + i * 0.045).toFixed(3) + 's' : '0s');
+    const SERVICES = [
+        { n: '01', t: 'SEO optimizacija', p1: 'M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0', p2: 'm21 21-4.3-4.3', p3: 'M8 11h6', d: 'Da Vas kupci nađu na Googleu kad traže ono što prodajete — u Vašem gradu i šire.' },
+        { n: '02', t: 'Web shop', p1: 'M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z', p2: 'M3 6h18', p3: 'M16 10a4 4 0 0 1-8 0', d: 'Online prodaja s plaćanjem karticom ili pouzećem, dostavom i pregledom narudžbi.' },
+        { n: '03', t: 'Nova ili obnovljena web stranica', p1: 'M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z', p2: 'M8 21h8', p3: 'M12 17v4', d: 'Brza, moderna stranica koja radi na mobitelu i donosi upite.' },
+        { n: '04', t: 'Javni pozivi i poticaji', p1: 'M3 22h18', p2: 'M6 18v-7M10 18v-7M14 18v-7M18 18v-7', p3: 'M12 2 20 7H4z', d: 'Pratimo vladine i druge javne pozive, provjerimo da li ispunjavate uslove i pripremimo prijavu.' },
+        { n: '05', t: 'Zamjena banke', p1: 'M8 3 4 7l4 4', p2: 'M4 7h16', p3: 'm16 21 4-4-4-4M20 17H4', d: 'Uporedimo uslove i provedemo prelazak na banku koja Vam više odgovara — bez zastoja u plaćanjima.' },
+        { n: '06', t: 'Ulazak u sistem PDV-a', p1: 'M19 5 5 19', p2: 'M9 6.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0', p3: 'M20 17.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0', d: 'Registracija za PDV i prilagođavanje faktura, cijena i knjigovodstva — na vrijeme i bez iznenađenja.' },
+        { n: '07', t: 'Google profil i lokalna vidljivost', p1: 'M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0', p2: 'M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0', p3: '', d: 'Uređen Google profil, mape i recenzije — dobar prvi utisak prije prvog klika.' },
+        { n: '08', t: 'Oglašavanje na mrežama i Googleu', p1: 'm3 11 18-5v12L3 14v-3z', p2: 'M11.6 16.8a3 3 0 1 1-5.8-1.6', p3: '', d: 'Kampanje s jasnim budžetom i mjesečnim izvještajem šta su donijele.' },
+        { n: '09', t: 'Prelazak na novo računovodstvo', p1: 'M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z', p2: 'M8 6h8', p3: 'M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01', d: 'Organizujemo predaju dokumentacije bez prekida u poslovanju.' }
+      ];
     return {
       t: Object.assign({ tint, cardBg: '#FFFFFF', cardText: 'var(--ink)', cardMut: 'var(--mut)', cardBd: 'var(--bd1)', cardLine: 'var(--bd2)', cardEye: 'var(--acct)', cardDot: 'var(--acc)', chipBg: tint, chipFg: 'var(--acct)', svcChipBg: tint, svcChipFg: 'var(--acct)' }, th), isTeal: th.teal, isNavy: !th.teal,
       // morph meni
@@ -635,17 +685,9 @@ class Component extends DCLogic {
         { t: 'Izvještaji bez Excel maratona', d: 'Prodaja, troškovi i naplata spremni svako jutro.' },
         { t: 'Obrada dokumenata', d: 'Ponude, ugovori i nalozi iz šablona za par minuta.' }
       ],
-      services: [
-        { n: '01', t: 'SEO optimizacija', p1: 'M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0', p2: 'm21 21-4.3-4.3', p3: 'M8 11h6', d: 'Da Vas kupci nađu na Googleu kad traže ono što prodajete — u Vašem gradu i šire.' },
-        { n: '02', t: 'Web shop', p1: 'M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z', p2: 'M3 6h18', p3: 'M16 10a4 4 0 0 1-8 0', d: 'Online prodaja s plaćanjem karticom ili pouzećem, dostavom i pregledom narudžbi.' },
-        { n: '03', t: 'Nova ili obnovljena web stranica', p1: 'M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z', p2: 'M8 21h8', p3: 'M12 17v4', d: 'Brza, moderna stranica koja radi na mobitelu i donosi upite.' },
-        { n: '04', t: 'Javni pozivi i poticaji', p1: 'M3 22h18', p2: 'M6 18v-7M10 18v-7M14 18v-7M18 18v-7', p3: 'M12 2 20 7H4z', d: 'Pratimo vladine i druge javne pozive, provjerimo da li ispunjavate uslove i pripremimo prijavu.' },
-        { n: '05', t: 'Zamjena banke', p1: 'M8 3 4 7l4 4', p2: 'M4 7h16', p3: 'm16 21 4-4-4-4M20 17H4', d: 'Uporedimo uslove i provedemo prelazak na banku koja Vam više odgovara — bez zastoja u plaćanjima.' },
-        { n: '06', t: 'Ulazak u sistem PDV-a', p1: 'M19 5 5 19', p2: 'M9 6.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0', p3: 'M20 17.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0', d: 'Registracija za PDV i prilagođavanje faktura, cijena i knjigovodstva — na vrijeme i bez iznenađenja.' },
-        { n: '07', t: 'Google profil i lokalna vidljivost', p1: 'M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0', p2: 'M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0', p3: '', d: 'Uređen Google profil, mape i recenzije — dobar prvi utisak prije prvog klika.' },
-        { n: '08', t: 'Oglašavanje na mrežama i Googleu', p1: 'm3 11 18-5v12L3 14v-3z', p2: 'M11.6 16.8a3 3 0 1 1-5.8-1.6', p3: '', d: 'Kampanje s jasnim budžetom i mjesečnim izvještajem šta su donijele.' },
-        { n: '09', t: 'Prelazak na novo računovodstvo', p1: 'M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z', p2: 'M8 6h8', p3: 'M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01', d: 'Organizujemo predaju dokumentacije bez prekida u poslovanju.' }
-      ],
+      services: SERVICES,
+      svcRow1: [...SERVICES.slice(0,5).map(x => ({ ...x, dup: 'false' })), ...SERVICES.slice(0,5).map(x => ({ ...x, dup: 'true' }))],
+      svcRow2: [...SERVICES.slice(5).map(x => ({ ...x, dup: 'false' })), ...SERVICES.slice(5).map(x => ({ ...x, dup: 'true' }))],
       quotes: [
         { q: '[Izjava klijenta: 1–2 rečenice o tome šta je BizPoint riješio — npr. koliko je brzo firma otvorena.]', n: '[Ime i prezime]', f: '[Firma, grad]' },
         { q: '[Izjava klijenta koji već ima firmu: šta se promijenilo nakon saradnje — SEO, web shop ili automatizacija.]', n: '[Ime i prezime]', f: '[Firma, grad]' },
