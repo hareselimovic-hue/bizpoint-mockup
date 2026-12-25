@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BizPoint — Teal + narandžasta — mockup</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:var(--acct)}a:hover{color:var(--ink)}
+.dot{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--acc);margin-left:.06em}
+.btn{transition:background-color .2s,color .2s,border-color .2s;cursor:pointer;text-decoration:none}
+.btn-cta:hover{background:var(--ink)!important;color:#fff!important}.btn-g:hover{border-color:var(--ink)!important}
+.mlink{transition:color .2s}.mlink:hover{color:var(--acct)!important}
+.slot{position:relative;min-height:452px}.slot:hover,.slot:focus-within{z-index:8}
+.slot>.card{position:absolute;top:0;left:0;right:0;min-height:452px;box-sizing:border-box}
+.card{transition:border-color .25s,box-shadow .25s;cursor:pointer;text-decoration:none}.card:hover,.card:focus-visible{border-color:var(--acc)!important;box-shadow:0 40px 70px -30px rgba(13,27,46,.5)!important}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.7,0,.2,1)}.more>div{min-height:0;overflow:hidden}
+.card:hover .more,.card:focus-visible .more{grid-template-rows:1fr}.hint{transition:opacity .2s}.card:hover .hint,.card:focus-visible .hint{opacity:0}
+.opt{cursor:pointer;transition:border-color .15s,background-color .15s}.opt:hover{border-color:var(--acc)!important}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input:focus{border-color:var(--acc)!important;outline:none}button:disabled{opacity:.45;cursor:not-allowed}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}details[open] .plus{transform:rotate(45deg)}.plus{transition:transform .2s}
+.hero-photo{position:absolute;right:max(0px,calc((100% - 1296px)/2));bottom:0;height:100%;width:auto;max-width:62%;pointer-events:none}
+@media (max-width: 900px){.hero-photo{position:relative;right:auto;height:auto;width:100%;max-width:440px;margin:0 auto;display:block}.hero-text{padding-bottom:24px!important}}
+@media (max-width: 640px){.slot{min-height:0}.slot>.card{position:relative}.hdr-cta{display:none!important}.bp-nav{left:auto!important;right:clamp(20px,4vw,48px);transform:none!important}.ai-svg text{font-size:22px!important}.ai-svg .ai-dot{r:16px}footer{padding-bottom:84px}}
+.mbar{display:none}@media (max-width: 640px){.mbar{display:flex}}
+@supports (animation-timeline: scroll()){@media (max-width: 640px){.mbar{animation:mbarIn linear both;animation-timeline:scroll(root);animation-range:560px 680px}}}
+@keyframes mbarIn{from{opacity:0;transform:translateY(120%)}to{opacity:1;transform:translateY(0)}}
+.svc{transition:border-color .2s,box-shadow .2s}.svc:hover{border-color:var(--bd3)!important;box-shadow:0 24px 40px -32px rgba(13,27,46,.35)}
+.ai-all{animation:aiAll 9s ease-in-out infinite}.ai-tangle{opacity:0;animation:aiTangle 9s ease-in-out infinite}.ai-flow{stroke-dasharray:448;stroke-dashoffset:0;animation:aiFlow 9s ease-in-out infinite}.ai-n{animation:aiMove 9s cubic-bezier(.7,0,.2,1) infinite}.ai-pulse{opacity:0;animation:aiPulse 9s linear infinite}.cap-a{opacity:0;animation:capA 9s ease infinite}.cap-b{animation:capB 9s ease infinite}.ai-dot{fill:var(--cta);stroke:var(--cta)}
+@keyframes aiAll{0%{opacity:0}4%,94%{opacity:1}100%{opacity:0}}@keyframes aiTangle{0%,22%{opacity:1}36%,100%{opacity:0}}@keyframes aiFlow{0%,40%{stroke-dashoffset:448}52%,100%{stroke-dashoffset:0}}@keyframes aiMove{0%,22%{transform:translate(var(--dx),var(--dy))}40%,100%{transform:translate(0px,0px)}}
+@keyframes aiPulse{0%,52%{opacity:0;transform:translateX(0px)}54%{opacity:1}88%{opacity:1;transform:translateX(448px)}92%,100%{opacity:0;transform:translateX(448px)}}@keyframes capA{0%,26%{opacity:1}32%,100%{opacity:0}}@keyframes capB{0%,34%{opacity:0}42%,94%{opacity:1}100%{opacity:0}}
+.l0{animation:l0 9s ease infinite}@keyframes l0{0%,52%{fill:var(--ink);stroke:rgba(255,255,255,.55)}55%,93%{fill:var(--cta);stroke:var(--cta)}100%{fill:var(--ink);stroke:rgba(255,255,255,.55)}}.l1{animation:l1 9s ease infinite}@keyframes l1{0%,61%{fill:var(--ink);stroke:rgba(255,255,255,.55)}64%,93%{fill:var(--cta);stroke:var(--cta)}100%{fill:var(--ink);stroke:rgba(255,255,255,.55)}}.l2{animation:l2 9s ease infinite}@keyframes l2{0%,70%{fill:var(--ink);stroke:rgba(255,255,255,.55)}73%,93%{fill:var(--cta);stroke:var(--cta)}100%{fill:var(--ink);stroke:rgba(255,255,255,.55)}}.l3{animation:l3 9s ease infinite}@keyframes l3{0%,79%{fill:var(--ink);stroke:rgba(255,255,255,.55)}82%,93%{fill:var(--cta);stroke:var(--cta)}100%{fill:var(--ink);stroke:rgba(255,255,255,.55)}}.l4{animation:l4 9s ease infinite}@keyframes l4{0%,88%{fill:var(--ink);stroke:rgba(255,255,255,.55)}91%,93%{fill:var(--cta);stroke:var(--cta)}100%{fill:var(--ink);stroke:rgba(255,255,255,.55)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}@keyframes fade{from{opacity:0;transform:translateX(24px)}}
+.r1{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.r2{animation:rise .8s .12s cubic-bezier(.2,.7,.2,1) both}.r3{animation:rise .8s .24s cubic-bezier(.2,.7,.2,1) both}.r4{animation:fade 1.1s .05s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){.r1,.r2,.r3,.r4,.ai-all,.ai-tangle,.ai-flow,.ai-n,.ai-pulse,.cap-a,.cap-b,.l0,.l1,.l2,.l3,.l4,.mbar{animation:none!important}.btn,.card,.opt,.plus,.more,.hint,.mlink{transition:none!important}}
+</style>
+
+<script src="https://unpkg.com/morphdom@2.7.4/dist/morphdom-umd.min.js"></script>
+</head>
+<body>
+<script type="text/plain" id="dc-tpl">
+<div style="--acc: {{ t.acc }}; --acct: {{ t.acct }}; --onacc: {{ t.onacc }}; --cta: {{ t.cta }}; --oncta: {{ t.oncta }}; --tint: {{ t.tint }}; --soft: {{ t.soft }}; --ink: {{ t.ink }}; --sbg: {{ t.sbg }}; --bd1: {{ t.bd1 }}; --bd2: {{ t.bd2 }}; --bd3: {{ t.bd3 }}; --mut: {{ t.mut }}; --mut2: {{ t.mut2 }}; --mut3: {{ t.mut3 }}; --dmut: {{ t.dmut }}; --dmut2: {{ t.dmut2 }}; --dtext: {{ t.dtext }}; --dmut3: {{ t.dmut3 }}; --dacc: {{ t.dacc }}; --dline: {{ t.dline }}; --fh: 'Manrope', 'Segoe UI', system-ui, sans-serif; --fb: 'Inter', 'Segoe UI', system-ui, sans-serif; font-family: var(--fb); color: var(--ink); background: #FFFFFF; font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased">
+
+<!-- Zamućena pozadina dok je meni otvoren (klik pored menija ga zatvara) -->
+<div aria-hidden="true" onClick="{{ closeMenu }}" style="position: fixed; inset: 0; z-index: 30; background: rgba(255,255,255,0.35); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); opacity: {{ ovOp }}; pointer-events: {{ ovPe }}; transition: opacity .4s ease"></div>
+
+<!-- HEADER: logo · morph meni u sredini · CTA -->
+<header style="position: sticky; top: 0; z-index: 40; background: {{ t.hdrBg }}; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--bd1)">
+<div style="position: relative; max-width: 1296px; margin: 0 auto; height: 72px; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#vrh" aria-label="BizPoint — početak" style="display: flex; align-items: baseline; font-family: var(--fh); font-weight: 800; font-size: 26px; letter-spacing: -0.04em; color: var(--ink); text-decoration: none">biz<span style="display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--acc); margin: 0 2px"></span>point</a>
+
+<nav aria-label="Glavna navigacija" class="bp-nav" style="position: absolute; left: 50%; top: 15px; transform: translateX(-50%); z-index: 50; width: {{ navW }}; border-radius: {{ navR }}; background: rgba(255,255,255,0.72); border: 1px solid var(--bd3); box-shadow: {{ navShadow }}; overflow: hidden; transition: width .5s cubic-bezier(.7,0,.2,1), border-radius .5s cubic-bezier(.7,0,.2,1), box-shadow .4s ease">
+<div style="padding: {{ navPad }}; transition: padding .5s cubic-bezier(.7,0,.2,1)">
+<button type="button" onClick="{{ toggleMenu }}" aria-expanded="{{ menuExpanded }}" aria-controls="bp-meni" class="mlink" style="width: 100%; height: 40px; border: 0; border-radius: 20px; background: {{ pillBg }}; font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; transition: background-color .4s ease">
+<span aria-hidden="true" style="position: relative; display: block; width: 15px; height: 10px">
+<span style="position: absolute; left: 0; width: 100%; height: 1.5px; background: currentColor; top: {{ l1Top }}; transform: rotate({{ l1Rot }}); transition: all .4s ease"></span>
+<span style="position: absolute; left: 0; width: 100%; height: 1.5px; background: currentColor; top: {{ l2Top }}; transform: rotate({{ l2Rot }}); transition: all .4s ease"></span>
+</span>{{ menuLabel }}</button>
+</div>
+<div id="bp-meni" style="display: grid; grid-template-rows: {{ navRows }}; visibility: {{ navVis }}; transition: grid-template-rows .55s cubic-bezier(.7,0,.2,1) {{ navRowsDelay }}">
+<div style="min-height: 0">
+<div style="padding: 18px 26px 26px">
+<p style="margin: 0 0 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mut3)">Meni</p>
+<ul style="list-style: none; margin: 0; padding: 0">
+<sc-for list="{{ menuItems }}" as="m" hint-placeholder-count="5">
+<li style="opacity: {{ m.op }}; transform: translateY({{ m.ty }}); transition: opacity .4s ease {{ m.delay }}, transform .4s ease {{ m.delay }}">
+<a href="{{ m.href }}" onClick="{{ closeMenu }}" class="mlink" style="display: block; padding: 5px 0; font-family: var(--fh); font-size: 24px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink); text-decoration: none">{{ m.label }}</a>
+</li>
+</sc-for>
+</ul>
+<div style="margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--bd1); display: grid; gap: 12px; opacity: {{ menuFootOp }}; transform: translateY({{ menuFootTy }}); transition: opacity .4s ease {{ menuFootDelay }}, transform .4s ease {{ menuFootDelay }}">
+<a href="#upitnik" onClick="{{ closeMenu }}" class="btn btn-cta" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; border-radius: 999px; background: var(--cta); color: var(--oncta); font-weight: 600; font-size: 15px">Zakažite razgovor</a>
+<span style="font-size: 14px; color: var(--mut); text-align: center">[TELEFON] · [E-MAIL]</span>
+</div>
+</div>
+</div>
+</div>
+</nav>
+
+<a href="#upitnik" class="btn btn-cta hdr-cta" style="display: inline-flex; align-items: center; background: var(--cta); color: var(--oncta); padding: 11px 20px; border-radius: 999px; font-weight: 600; font-size: 15px">Zakažite razgovor</a>
+</div>
+</header>
+
+<!-- HERO -->
+<div id="vrh" style="position: relative; overflow: hidden; background: {{ t.heroBg }}">
+<div style="position: relative; max-width: 1296px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; min-height: 820px; display: flex; align-items: center">
+<div class="hero-text" style="position: relative; z-index: 2; max-width: 620px; padding: 56px 0 200px">
+<p class="r1" style="margin: 0 0 28px; display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)"><span style="width: 28px; height: 1px; background: var(--acct)"></span>Usluge za poduzetnike · cijela BiH</p>
+<h1 class="r2" style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">Pokrenite biznis <span style="color: var(--acct)">bez lutanja</span> od šaltera do <span style="white-space: nowrap">šaltera<span class="dot"></span></span></h1>
+<p class="r3" style="margin: 28px 0 0; max-width: 540px; font-size: 18px; line-height: 1.65; color: var(--mut2)">Registracija, računovodstvo, banka, domena i web stranica — jedan kontakt vodi Vašu firmu kroz sve korake. Firmama koje već rade pomažemo da rastu i rade pametnije.</p>
+<div class="r3" style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#upitnik" class="btn btn-cta" style="display: inline-flex; align-items: center; gap: 10px; background: var(--cta); color: var(--oncta); padding: 17px 28px; border-radius: 999px; font-weight: 600; font-size: 16px">Odgovorite na 3 pitanja<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<a href="#startup" class="btn btn-g" style="display: inline-flex; align-items: center; padding: 16px 26px; border-radius: 999px; border: 1.5px solid rgba(13,27,46,.28); color: var(--ink); font-weight: 600; font-size: 16px">Pogledajte usluge</a>
+</div>
+<div class="r3" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 15px; color: var(--mut2)">
+<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--acct)"><path d="M20 6 9 17l-5-5"></path></svg>Prvi razgovor bez obaveze</span>
+<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--acct)"><path d="M20 6 9 17l-5-5"></path></svg>FBiH, RS i Brčko distrikt</span>
+</div>
+</div>
+</div>
+<img class="hero-photo r4" src="img/osnivac.webp" alt="Osnivač BizPointa u smeđem sakou i plavoj kravati">
+</div>
+
+<!-- DVA PUTA: kartice preko donjeg dijela heroja, na hover se rašire na 7 usluga -->
+<section aria-label="Odaberite svoj put" style="position: relative; z-index: 4; max-width: 1296px; margin: -140px auto 0; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{ paths }}" as="p" hint-placeholder-count="2">
+<div class="slot">
+<a href="#upitnik" class="card" onClick="{{ p.pick }}" style="display: flex; flex-direction: column; gap: 18px; background: {{ t.cardBg }}; color: {{ t.cardText }}; border: 1px solid {{ t.cardBd }}; border-radius: 24px; padding: clamp(28px, 3vw, 40px); box-shadow: 0 30px 60px -36px rgba(13,27,46,.45)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="width: 56px; height: 56px; border-radius: 50%; background: {{ t.chipBg }}; color: {{ t.chipFg }}; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ p.isStart }}" hint-placeholder-val="{{ true }}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"></path><path d="M2 20h3"></path><path d="M13 20h9"></path><path d="M10 12v.01"></path><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z"></path></svg></sc-if>
+<sc-if value="{{ p.isFirm }}" hint-placeholder-val="{{ false }}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg></sc-if>
+</span>
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{ t.cardEye }}">{{ p.eyebrow }}</span>
+</div>
+<div>
+<h2 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(26px, 2.3vw, 32px); line-height: 1.15; letter-spacing: -0.035em">{{ p.title }}</h2>
+<p style="margin: 8px 0 0; font-size: 16px; color: {{ t.cardMut }}">{{ p.text }}</p>
+</div>
+<div style="border-top: 1px solid {{ t.cardLine }}; padding-top: 18px">
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 16px">
+<sc-for list="{{ p.items }}" as="i" hint-placeholder-count="3"><li style="display: flex; gap: 12px; align-items: center"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: {{ t.cardDot }}"></span>{{ i.t }}</li></sc-for>
+</ul>
+<div class="more"><div>
+<ul style="list-style: none; margin: 0; padding: 10px 0 0; display: grid; gap: 10px; font-size: 16px">
+<sc-for list="{{ p.more }}" as="i" hint-placeholder-count="4"><li style="display: flex; gap: 12px; align-items: center"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: {{ t.cardDot }}"></span>{{ i.t }}</li></sc-for>
+</ul>
+</div></div>
+<p class="hint" style="margin: 10px 0 0; font-size: 14px; color: {{ t.cardMut }}">{{ p.hint }}</p>
+</div>
+<span style="margin-top: auto; display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: {{ t.cardEye }}">{{ p.cta }}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+</a>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- ZVUČI POZNATO? (nove firme) -->
+<section style="background: #FFFFFF">
+<div style="max-width: 1296px; margin: 0 auto; padding: clamp(88px, 9vw, 136px) clamp(20px, 4vw, 48px) clamp(72px, 8vw, 120px); box-sizing: border-box">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)">Zvuči poznato?</p>
+<h2 style="margin: 0; max-width: 820px; font-family: var(--fh); font-weight: 700; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em; text-wrap: balance">Otvaranje firme ne bi smjelo biti drugi <span style="white-space: nowrap">posao<span class="dot"></span></span></h2>
+<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{ pains }}" as="x" hint-placeholder-count="3">
+<article style="background: var(--sbg); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: var(--fh); font-weight: 800; font-size: 40px; line-height: 1; letter-spacing: -0.03em; color: var(--acct)">{{ x.n }}</span>
+<h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 600; line-height: 1.3">{{ x.t }}</h3>
+<p style="margin: 0; font-size: 16px; color: var(--mut)">{{ x.d }}</p>
+</article>
+</sc-for>
+</div>
+<p style="margin: 56px 0 0; padding-top: 40px; border-top: 1px solid var(--bd1); max-width: 900px; font-family: var(--fh); font-size: clamp(26px, 2.5vw, 36px); font-weight: 700; line-height: 1.2; letter-spacing: -0.03em; text-wrap: balance">BizPoint sve to spaja u <span style="color: var(--acct)">jedan plan i jedan <span style="white-space: nowrap">kontakt<span class="dot"></span></span></span></p>
+</div>
+</section>
+
+<!-- NOVE FIRME: 6 koraka -->
+<section id="startup" style="background: var(--ink); color: #FFFFFF">
+<div style="max-width: 1296px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px); box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 64px">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dacc)">Za nove firme</p>
+<h2 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em">Od ideje do prve <span style="white-space: nowrap">fakture<span class="dot" style="background: var(--soft)"></span></span></h2>
+</div>
+<p style="flex: 1 1 360px; max-width: 460px; margin: 0; font-size: 18px; color: var(--dmut)">Šest koraka kroz koje prolazi svaka nova firma. Mi ih vodimo redom — Vi pratite jedan kontakt umjesto šest šaltera.</p>
+</div>
+<ol style="list-style: none; margin: 72px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(196px, 100%), 1fr)); column-gap: 0; row-gap: 48px">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="6">
+<li style="position: relative; padding: 40px 28px 0 0">
+<span aria-hidden="true" style="position: absolute; top: 7px; left: 0; right: 0; height: 1px; background: var(--dline)"></span>
+<span aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 15px; height: 15px; border-radius: 50%; background: var(--ink); border: 1.5px solid var(--soft); box-sizing: border-box"></span>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: var(--dacc); font-variant-numeric: tabular-nums">{{ s.n }}</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.3">{{ s.t }}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--dmut)">{{ s.d }}</p>
+</li>
+</sc-for>
+</ol>
+<div style="margin-top: 72px; padding-top: 36px; border-top: 1px solid var(--dline); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<p style="margin: 0; font-family: var(--fh); font-size: 22px; font-weight: 600; letter-spacing: -0.02em; color: var(--dtext)">Vi se bavite idejom. Papirologija je naša briga.</p>
+<a href="#upitnik" class="btn btn-cta" onClick="{{ pickStart }}" style="display: inline-flex; align-items: center; gap: 10px; background: var(--cta); color: var(--oncta); padding: 16px 26px; border-radius: 999px; font-weight: 600; font-size: 16px">Želim otvoriti firmu<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+</div>
+</div>
+</section>
+
+<!-- VEĆ RADITE? (postojeće firme) -->
+<section id="firme" style="background: var(--sbg)">
+<div style="max-width: 1296px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 88px; align-items: flex-start">
+<div style="flex: 1 1 440px; min-width: 0; padding-top: 12px">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)">Za firme koje već rade</p>
+<h2 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em; text-wrap: balance">Već radite, ali osjećate da može <span style="white-space: nowrap">bolje<span class="dot"></span></span></h2>
+<p style="margin: 24px 0 0; max-width: 520px; font-size: 18px; color: var(--mut)">Firma stoji na nogama, ali dan prolazi u administraciji, kupci Vas teško nalaze online, a rast je sporiji nego što bi mogao biti. Upravo tu ulazimo mi — pogledamo gdje gubite vrijeme i novac, pa to riješimo redom.</p>
+<a href="#upitnik" class="btn btn-cta" onClick="{{ pickFirm }}" style="margin-top: 36px; display: inline-flex; align-items: center; gap: 10px; background: var(--cta); color: var(--oncta); padding: 16px 26px; border-radius: 999px; font-weight: 600; font-size: 16px">Pogledajmo šta može bolje<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: clamp(24px, 3vw, 40px); box-shadow: 0 30px 60px -44px rgba(13,27,46,.4)">
+<p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--mut)">Prepoznajete li se?</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid">
+<sc-for list="{{ signals }}" as="g" hint-placeholder-count="6">
+<li style="display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid var(--bd2); font-size: 17px; line-height: 1.5">
+<span aria-hidden="true" style="flex: none; margin-top: 2px; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--acc); color: var(--acct); display: flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>{{ g.t }}</li>
+</sc-for>
+</ul>
+<p style="margin: 20px 0 0; font-size: 16px; font-weight: 600">Dvije ili više kvačica? Vrijeme je za razgovor.</p>
+</div>
+</div>
+</section>
+
+<!-- USLUGE ZA POSTOJEĆE FIRME + AI -->
+<section id="usluge-firme" style="background: #FFFFFF">
+<div style="max-width: 1296px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px); box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 64px">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)">Usluge za postojeće firme</p>
+<h2 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em">Sve za sljedeći korak Vaše <span style="white-space: nowrap">firme<span class="dot"></span></span></h2>
+</div>
+<p style="flex: 1 1 360px; max-width: 460px; margin: 0; font-size: 18px; color: var(--mut)">Sve usluge za nove firme dostupne su i firmama koje već posluju. Uz to: vidljivost, prodaja online, javni pozivi, banka, PDV — i manje ručnog posla.</p>
+</div>
+<div id="ai" style="margin-top: 64px; position: relative; overflow: hidden; background: var(--ink); color: #FFFFFF; border-radius: 28px; padding: clamp(32px, 4.5vw, 64px)">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center">
+<div style="position: relative; flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 20px; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dacc)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--dacc)"></span>Izdvajamo</p>
+<h3 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(28px, 2.8vw, 40px); line-height: 1.12; letter-spacing: -0.035em">AI optimizacija procesa</h3>
+<p style="margin: 20px 0 0; max-width: 480px; font-size: 18px; color: var(--dmut2)">Prođemo kroz Vaš radni dan i pronađemo poslove koji se ponavljaju — pa ih predamo automatizaciji. Tim radi ono za šta ga plaćate, a ne prepisivanje iz tabele u tabelu.</p>
+<a href="#upitnik" class="btn btn-cta" onClick="{{ pickFirm }}" style="margin-top: 32px; display: inline-flex; align-items: center; gap: 10px; background: var(--cta); color: var(--oncta); padding: 15px 24px; border-radius: 999px; font-weight: 600; font-size: 16px">Provjerite šta se može automatizovati</a>
+</div>
+<div style="position: relative; flex: 1 1 460px; min-width: 0; background: rgba(255,255,255,0.04); border: 1px solid var(--dline); border-radius: 22px; padding: 12px">
+<svg class="ai-svg" viewBox="0 0 560 320" role="img" aria-label="Animacija: razbacani ručni koraci — upit, ponuda, faktura, naplata, izvještaj — spajaju se u jedan automatizovan tok" style="display: block; width: 100%; height: auto; font-family: var(--fb)">
+<g class="ai-all">
+<text class="cap-a" x="24" y="36" style="fill: var(--dmut); font-size: 14px; font-weight: 600">Danas: ručno, razbacano, sporo</text>
+<text class="cap-b" x="24" y="36" style="fill: var(--dacc); font-size: 14px; font-weight: 700">Sa AI: jedan tok, bez prepisivanja</text>
+<g class="ai-tangle" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="1.5" stroke-dasharray="5 6"><path d="M96 70 L318 250 L150 80 L470 240 L250 120"></path><path d="M96 70 L470 240"></path><path d="M318 250 L250 120"></path></g>
+<path class="ai-flow" d="M56 150 L504 150" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2"></path>
+<g class="ai-pulse"><circle cx="56" cy="150" r="14" style="fill: var(--cta); opacity: 0.25"></circle><circle cx="56" cy="150" r="6" style="fill: var(--cta)"></circle></g>
+<g class="ai-n" style="--dx: 40px; --dy: -80px"><circle class="ai-dot l0" cx="56" cy="150" r="13" stroke-width="2"></circle><text x="56" y="190" text-anchor="middle" style="fill: var(--dmut2); font-size: 13px; font-weight: 600">Upit</text></g>
+<g class="ai-n" style="--dx: 150px; --dy: 100px"><circle class="ai-dot l1" cx="168" cy="150" r="13" stroke-width="2"></circle><text x="168" y="190" text-anchor="middle" style="fill: var(--dmut2); font-size: 13px; font-weight: 600">Ponuda</text></g>
+<g class="ai-n" style="--dx: -130px; --dy: -70px"><circle class="ai-dot l2" cx="280" cy="150" r="13" stroke-width="2"></circle><text x="280" y="190" text-anchor="middle" style="fill: var(--dmut2); font-size: 13px; font-weight: 600">Faktura</text></g>
+<g class="ai-n" style="--dx: 78px; --dy: 90px"><circle class="ai-dot l3" cx="392" cy="150" r="13" stroke-width="2"></circle><text x="392" y="190" text-anchor="middle" style="fill: var(--dmut2); font-size: 13px; font-weight: 600">Naplata</text></g>
+<g class="ai-n" style="--dx: -254px; --dy: -30px"><circle class="ai-dot l4" cx="504" cy="150" r="13" stroke-width="2"></circle><text x="504" y="190" text-anchor="middle" style="fill: var(--dmut2); font-size: 13px; font-weight: 600">Izvještaj</text></g>
+</g>
+</svg>
+</div>
+</div>
+<ul style="position: relative; list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 12px">
+<sc-for list="{{ aiItems }}" as="a" hint-placeholder-count="4">
+<li style="display: flex; gap: 14px; align-items: flex-start; background: rgba(255,255,255,0.06); border: 1px solid var(--dline); border-radius: 16px; padding: 18px 20px">
+<span style="flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: var(--soft)"></span>
+<span><strong style="display: block; font-weight: 600; font-size: 16px">{{ a.t }}</strong><span style="font-size: 15px; color: var(--dmut)">{{ a.d }}</span></span>
+</li>
+</sc-for>
+</ul>
+</div>
+<div style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{ services }}" as="c" hint-placeholder-count="9">
+<article class="svc" style="border: 1px solid var(--bd1); border-radius: 20px; padding: 32px; background: #FFFFFF; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: {{ t.svcChipBg }}; color: {{ t.svcChipFg }}; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ c.p1 }}"></path><path d="{{ c.p2 }}"></path><path d="{{ c.p3 }}"></path></svg></span>
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: var(--mut3); font-variant-numeric: tabular-nums">{{ c.n }}</span>
+</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.3">{{ c.t }}</h3>
+<p style="margin: 0; font-size: 16px; color: var(--mut)">{{ c.d }}</p>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- O NAMA -->
+<section id="o-nama" style="background: var(--sbg); overflow: hidden">
+<div style="max-width: 1296px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 88px; align-items: center">
+<div style="flex: 0 1 480px; min-width: 0; position: relative">
+<div aria-hidden="true" style="position: absolute; top: -20px; left: -20px; width: 160px; height: 160px; border-radius: 50%; background: var(--cta)"></div>
+<div aria-hidden="true" style="position: absolute; bottom: -24px; right: -24px; width: 110px; height: 110px; border-radius: 50%; border: 1.5px solid var(--cta)"></div>
+<img src="img/osnivac-ured.jpg" alt="Osnivač BizPointa za laptopom u kancelariji" style="position: relative; display: block; width: 100%; aspect-ratio: 1174 / 1213; object-fit: cover; border-radius: 28px; background: #D9DCE1; box-shadow: 0 40px 70px -40px rgba(13,27,46,.5)">
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)">Ko stoji iza BizPointa</p>
+<h2 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em">Iza svake tačke stoji <span style="white-space: nowrap">tim<span class="dot"></span></span></h2>
+<p style="margin: 28px 0 0; max-width: 560px; font-size: 18px; color: var(--mut)">[Kratko o timu: ko je osnivač, koje stručnjake BizPoint okuplja — pravo, računovodstvo, web i AI — i s kojim partnerima sarađuje: banke, računovodstva, notari. Dvije do tri rečenice.]</p>
+<dl style="margin: 44px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 24px">
+<div style="border-top: 1px solid var(--bd3); padding-top: 16px"><dt style="font-family: var(--fh); font-weight: 800; font-size: 40px; line-height: 1; letter-spacing: -0.03em; color: var(--acct)">[X]+</dt><dd style="margin: 8px 0 0; font-size: 15px; color: var(--mut)">otvorenih firmi</dd></div>
+<div style="border-top: 1px solid var(--bd3); padding-top: 16px"><dt style="font-family: var(--fh); font-weight: 800; font-size: 40px; line-height: 1; letter-spacing: -0.03em; color: var(--acct)">[X]</dt><dd style="margin: 8px 0 0; font-size: 15px; color: var(--mut)">stručnjaka u timu</dd></div>
+<div style="border-top: 1px solid var(--bd3); padding-top: 16px"><dt style="font-family: var(--fh); font-weight: 800; font-size: 40px; line-height: 1; letter-spacing: -0.03em; color: var(--acct)">[X]</dt><dd style="margin: 8px 0 0; font-size: 15px; color: var(--mut)">partnera u BiH</dd></div>
+</dl>
+</div>
+</div>
+<div style="max-width: 1296px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px) clamp(72px, 8vw, 120px); box-sizing: border-box">
+<p style="margin: 0 0 24px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)">Iskustva klijenata</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{ quotes }}" as="qt" hint-placeholder-count="3">
+<figure style="margin: 0; background: {{ t.cardBg }}; border: 1px solid {{ t.cardBd }}; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 24px 50px -40px rgba(13,27,46,.35)">
+<svg width="28" height="22" viewBox="0 0 28 22" aria-hidden="true" style="color: var(--cta)"><path fill="currentColor" d="M0 22V12.6C0 5.4 3.9 1.2 11 0l1.3 3.4C8.4 4.6 6.6 7 6.4 10.4H11V22H0Zm16 0V12.6C16 5.4 19.9 1.2 27 0l1 3.4c-3.9 1.2-5.6 3.6-5.8 7H27V22H16Z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: {{ t.cardText }}">{{ qt.q }}</blockquote>
+<figcaption style="margin-top: auto; font-size: 15px"><strong style="display: block; font-weight: 600; color: {{ t.cardText }}">{{ qt.n }}</strong><span style="color: {{ t.cardMut }}">{{ qt.f }}</span></figcaption>
+</figure>
+</sc-for>
+</div>
+<p style="margin: 32px 0 0; font-size: 15px; color: var(--mut)">Sarađujemo s: <strong style="font-weight: 600; color: var(--ink)">[logotipi partnera — banke, računovodstva, notari]</strong></p>
+</div>
+</section>
+
+<!-- ČESTA PITANJA -->
+<section id="pitanja" style="background: #FFFFFF">
+<div style="max-width: 1296px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px); box-sizing: border-box">
+<div style="max-width: 680px; margin: 0 auto; text-align: center">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)">Pitanja</p>
+<h2 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em">Česta <span style="white-space: nowrap">pitanja<span class="dot"></span></span></h2>
+<p style="margin: 20px auto 0; max-width: 520px; font-size: 17px; color: var(--mut)">Ne vidite svoje pitanje? Ostavite broj u upitniku — odgovorit ćemo na sve u prvom razgovoru.</p>
+</div>
+<div style="max-width: 860px; margin: 48px auto 0; display: grid; border-top: 1px solid var(--bd1)">
+<sc-for list="{{ faq }}" as="f" hint-placeholder-count="7">
+<details style="border-bottom: 1px solid var(--bd1)">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 0; font-size: 19px; font-weight: 600; min-height: 44px">{{ f.q }}<span class="plus" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--bd3); display: flex; align-items: center; justify-content: center; color: var(--acct)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span></summary>
+<p style="margin: 0 0 24px; max-width: 680px; font-size: 17px; color: var(--mut)">{{ f.a }}</p>
+</details>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- UPITNIK -->
+<section id="upitnik" style="background: var(--sbg)">
+<div style="max-width: 1296px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px 80px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acct)">Upitnik · manje od minute</p>
+<h2 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: clamp(32px, 3.3vw, 48px); line-height: 1.1; letter-spacing: -0.035em; text-wrap: balance">Recite nam gdje ste. Mi ćemo <span style="white-space: nowrap">nazvati<span class="dot"></span></span></h2>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; display: grid; gap: 28px">
+<li style="display: flex; gap: 20px"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--ink); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700">1</span><span><strong style="display: block; font-weight: 600">Odgovorite na tri pitanja</strong><span style="color: var(--mut); font-size: 16px">Bez dugih formulara — samo ono što nam treba za prvi razgovor.</span></span></li>
+<li style="display: flex; gap: 20px"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--ink); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700">2</span><span><strong style="display: block; font-weight: 600">Nazovemo Vas i napravimo plan</strong><span style="color: var(--mut); font-size: 16px">Dogovorimo šta Vam treba, kojim redom i u kojem roku.</span></span></li>
+<li style="display: flex; gap: 20px"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--ink); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700">3</span><span><strong style="display: block; font-weight: 600">Mi vodimo, Vi radite</strong><span style="color: var(--mut); font-size: 16px">Vaš koordinator prati sve korake, a tim stručnjaka radi u pozadini.</span></span></li>
+</ol>
+<div style="margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--bd3); display: grid; gap: 16px">
+<p style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 600"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--acct); flex: none"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0"></path><path d="M12 6v6l4 2"></path></svg>Javljamo se [isti ili sljedeći radni dan].</p>
+<p style="margin: 0; font-size: 16px; color: var(--mut)">Radije pišete? <a href="viber://chat?number=%2B387000000000" style="font-weight: 600">Viber</a> · <a href="https://wa.me/387000000000" style="font-weight: 600">WhatsApp</a> · [BROJ TELEFONA]</p>
+</div>
+</div>
+
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border-radius: 28px; padding: clamp(24px, 3.5vw, 48px); box-shadow: 0 30px 60px -40px rgba(13,27,46,.35); min-height: 470px; box-sizing: border-box; display: flex; flex-direction: column">
+<sc-if value="{{ showProgress }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--acct)">{{ stepLabel }}</span>
+<div style="display: flex; gap: 6px" aria-hidden="true">
+<sc-for list="{{ bars }}" as="b" hint-placeholder-count="4"><span style="width: 32px; height: 4px; border-radius: 4px; background: {{ b.bg }}"></span></sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep1 }}" hint-placeholder-val="{{ true }}">
+<h3 style="margin: 0 0 24px; font-family: var(--fh); font-weight: 700; font-size: 28px; line-height: 1.2; letter-spacing: -0.035em">Gdje se Vaš biznis nalazi danas?</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px">
+<sc-for list="{{ paths }}" as="p" hint-placeholder-count="2">
+<button type="button" class="opt" onClick="{{ p.choose }}" aria-pressed="{{ p.qPressed }}" style="text-align: left; font: inherit; color: var(--ink); background: {{ p.qBg }}; border: 1.5px solid {{ p.qBorder }}; border-radius: 20px; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: var(--tint); color: var(--acct); display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ p.isStart }}" hint-placeholder-val="{{ true }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"></path><path d="M2 20h3"></path><path d="M13 20h9"></path><path d="M10 12v.01"></path><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z"></path></svg></sc-if>
+<sc-if value="{{ p.isFirm }}" hint-placeholder-val="{{ false }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg></sc-if>
+</span>
+<span style="font-size: 20px; font-weight: 600; line-height: 1.25">{{ p.title }}</span>
+<span style="font-size: 15px; line-height: 1.5; color: var(--mut)">{{ p.text }}</span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep2 }}" hint-placeholder-val="{{ false }}">
+<h3 style="margin: 0 0 8px; font-family: var(--fh); font-weight: 700; font-size: 28px; line-height: 1.2; letter-spacing: -0.035em">Šta Vam treba?</h3>
+<p style="margin: 0 0 24px; color: var(--mut); font-size: 16px">Označite sve što se odnosi na Vas.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ serviceOpts }}" as="o" hint-placeholder-count="7">
+<button type="button" class="opt" onClick="{{ o.toggle }}" aria-pressed="{{ o.pressed }}" style="font: inherit; font-size: 15px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 10px 18px; border-radius: 999px; border: 1.5px solid {{ o.border }}; background: {{ o.bg }}; color: {{ o.color }}">
+<sc-if value="{{ o.selected }}" hint-placeholder-val="{{ false }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></sc-if>{{ o.label }}</button>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep3 }}" hint-placeholder-val="{{ false }}">
+<h3 style="margin: 0 0 24px; font-family: var(--fh); font-weight: 700; font-size: 28px; line-height: 1.2; letter-spacing: -0.035em">{{ q3Title }}</h3>
+<div style="display: grid; gap: 10px">
+<sc-for list="{{ q3Opts }}" as="q" hint-placeholder-count="3">
+<button type="button" class="opt" onClick="{{ q.pick }}" style="font: inherit; text-align: left; font-size: 17px; font-weight: 500; color: var(--ink); display: flex; align-items: center; justify-content: space-between; min-height: 60px; padding: 14px 22px; border-radius: 16px; border: 1.5px solid {{ q.border }}; background: {{ q.bg }}">{{ q.label }}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--acct)"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep4 }}" hint-placeholder-val="{{ false }}">
+<h3 style="margin: 0 0 8px; font-family: var(--fh); font-weight: 700; font-size: 28px; line-height: 1.2; letter-spacing: -0.035em">Kome da se javimo?</h3>
+<p style="margin: 0 0 24px; color: var(--mut); font-size: 16px">Nazvat ćemo Vas da dogovorimo razgovor.</p>
+<div style="display: grid; gap: 18px">
+<label style="display: grid; gap: 8px; font-size: 14px; font-weight: 600">Ime i prezime
+<input type="text" autocomplete="name" value="{{ name }}" onChange="{{ onName }}" placeholder="npr. Amra Hodžić" style="font: inherit; font-size: 17px; font-weight: 400; color: var(--ink); padding: 14px 16px; border: 1.5px solid var(--bd3); border-radius: 12px; background: #FFFFFF; min-height: 52px; box-sizing: border-box">
+</label>
+<label style="display: grid; gap: 8px; font-size: 14px; font-weight: 600">Broj telefona
+<input type="tel" autocomplete="tel" value="{{ phone }}" onChange="{{ onPhone }}" placeholder="06x xxx xxx" style="font: inherit; font-size: 17px; font-weight: 400; color: var(--ink); padding: 14px 16px; border: 1.5px solid var(--bd3); border-radius: 12px; background: #FFFFFF; min-height: 52px; box-sizing: border-box">
+</label>
+<div style="display: grid; gap: 8px">
+<span style="font-size: 14px; font-weight: 600">Kada Vam najviše odgovara poziv?</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ timeOpts }}" as="tm" hint-placeholder-count="3">
+<button type="button" class="opt" onClick="{{ tm.pick }}" aria-pressed="{{ tm.pressed }}" style="font: inherit; font-size: 15px; font-weight: 500; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1.5px solid {{ tm.border }}; background: {{ tm.bg }}; color: {{ tm.color }}">{{ tm.label }}</button>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isStep5 }}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 20px">
+<span style="width: 64px; height: 64px; border-radius: 50%; background: var(--acc); color: var(--onacc); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+<h3 style="margin: 0; font-family: var(--fh); font-weight: 700; font-size: 32px; line-height: 1.15; letter-spacing: -0.035em">{{ thanks }}</h3>
+<p style="margin: 0; font-size: 18px; color: var(--mut)">{{ callLine }}</p>
+<dl style="margin: 8px 0 0; padding: 20px 22px; background: var(--sbg); border-radius: 16px; display: grid; gap: 12px; font-size: 15px">
+<div><dt style="font-weight: 600">Faza</dt><dd style="margin: 2px 0 0; color: var(--mut)">{{ pathLabel }}</dd></div>
+<div><dt style="font-weight: 600">Treba Vam</dt><dd style="margin: 2px 0 0; color: var(--mut)">{{ servicesText }}</dd></div>
+<div><dt style="font-weight: 600">{{ q3Short }}</dt><dd style="margin: 2px 0 0; color: var(--mut)">{{ q3Answer }}</dd></div>
+</dl>
+<button type="button" class="btn btn-g" onClick="{{ reset }}" style="align-self: flex-start; font: inherit; font-size: 15px; font-weight: 600; color: var(--ink); background: transparent; padding: 12px 20px; border-radius: 999px; border: 1.5px solid var(--bd3)">Pošalji novi upit</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ showNav }}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: auto; padding-top: 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<sc-if value="{{ showBack }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="btn" onClick="{{ back }}" style="font: inherit; font-size: 15px; font-weight: 600; color: var(--mut); background: transparent; border: 0; padding: 12px 4px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>Nazad</button>
+</sc-if>
+<sc-if value="{{ isStep1 }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="btn btn-cta" onClick="{{ next }}" style="margin-left: auto; font: inherit; font-size: 16px; font-weight: 600; color: var(--oncta); background: var(--cta); border: 0; padding: 15px 26px; border-radius: 999px; min-height: 52px">Dalje</button>
+</sc-if>
+<sc-if value="{{ isStep2 }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="btn btn-cta" onClick="{{ next }}" disabled="{{ step2Disabled }}" style="margin-left: auto; font: inherit; font-size: 16px; font-weight: 600; color: var(--oncta); background: var(--cta); border: 0; padding: 15px 26px; border-radius: 999px; min-height: 52px">Dalje</button>
+</sc-if>
+<sc-if value="{{ isStep4 }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="btn btn-cta" onClick="{{ submit }}" disabled="{{ step4Disabled }}" style="margin-left: auto; font: inherit; font-size: 16px; font-weight: 600; color: var(--oncta); background: var(--cta); border: 0; padding: 15px 26px; border-radius: 999px; min-height: 52px">Pošaljite — nazvat ćemo Vas</button>
+</sc-if>
+</div>
+<sc-if value="{{ isStep4 }}" hint-placeholder-val="{{ false }}"><p style="margin: 16px 0 0; font-size: 13px; line-height: 1.5; color: var(--mut3)">Slanjem pristajete da Vas kontaktiramo u vezi s ovim upitom. Podatke ne dijelimo s trećim stranama. <a href="#">Politika privatnosti</a></p></sc-if>
+</sc-if>
+</div>
+</div>
+</section>
+
+<!-- MOBILNA TRAKA: pojavi se kad se prođe hero -->
+<div class="mbar" style="position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 35; gap: 8px; padding: 8px; border-radius: 999px; background: rgba(255,255,255,0.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 16px 40px -16px rgba(13,27,46,.45); border: 1px solid var(--bd1)">
+<a href="#upitnik" class="btn btn-cta" style="flex: 1; display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 999px; background: var(--cta); color: var(--oncta); font-weight: 600; font-size: 16px">Zakažite razgovor</a>
+<a href="viber://chat?number=%2B387000000000" aria-label="Pišite nam na Viber" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--ink); color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></a>
+</div>
+
+<!-- FOOTER -->
+<footer style="background: var(--ink); color: #FFFFFF">
+<div style="max-width: 1296px; margin: 0 auto; padding: 72px clamp(20px, 4vw, 48px) 40px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px 64px">
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; display: flex; align-items: baseline; font-family: var(--fh); font-weight: 800; font-size: 28px; letter-spacing: -0.04em">biz<span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--soft); margin: 0 2px"></span>point</p>
+<p style="margin: 16px 0 0; max-width: 340px; font-family: var(--fh); font-size: 20px; font-weight: 600; line-height: 1.35; letter-spacing: -0.02em; color: var(--dmut2)">Sve za start i rast Vašeg biznisa — na jednoj tački.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 80px; font-size: 15px">
+<div style="display: grid; gap: 10px; align-content: start">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dacc)">Usluge</span>
+<a href="#startup" style="color: var(--dtext); text-decoration: none">Za nove firme</a>
+<a href="#firme" style="color: var(--dtext); text-decoration: none">Za postojeće firme</a>
+<a href="#ai" style="color: var(--dtext); text-decoration: none">AI optimizacija procesa</a>
+<a href="#pitanja" style="color: var(--dtext); text-decoration: none">Česta pitanja</a>
+</div>
+<div style="display: grid; gap: 10px; align-content: start; color: var(--dtext)">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dacc)">Kontakt</span>
+<span>[TELEFON]</span>
+<span><a href="viber://chat?number=%2B387000000000" style="color: var(--dtext)">Viber</a> · <a href="https://wa.me/387000000000" style="color: var(--dtext)">WhatsApp</a></span>
+<span>[E-MAIL]</span>
+<span>[ADRESA, GRAD]</span>
+</div>
+</div>
+</div>
+<div style="margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--dline); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--dmut3)">
+<span>© 2026 BizPoint</span>
+<span><a href="#" style="color: var(--dmut3)">Politika privatnosti</a> · Usluge za poduzetnike u cijeloj Bosni i Hercegovini</span>
+</div>
+</div>
+</footer>
+</div>
+</script>
+<div id="dc-root"></div>
+<script type="text/plain" id="dc-logic">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { menu: false, step: 1, path: null, picked: [], q3: null, name: '', phone: '', time: 'Bilo kada' };
+  }
+  renderVals() {
+    const s = this.state;
+    const THEMES = {
+      'Navy + plava': { teal: false, acc: '#285A92', acct: '#285A92', onacc: '#FFFFFF', cta: '#E3A62F', oncta: '#162A43', ink: '#162A43', sbg: '#F5F7FA', bd1: '#E2E7EE', bd2: '#E8ECF2', bd3: '#D3DAE4', mut: '#46536A', mut2: '#3C485C', mut3: '#5A667A', dmut: '#B7C4DA', dmut2: '#C3CFE3', dtext: '#E4EAF4', dmut3: '#93A3BD', dacc: '#8DB4DC', dline: '#2F4A6B', soft: '#4D84BA',
+        hdrBg: 'rgba(231, 234, 239, 0.86)',
+        heroBg: 'linear-gradient(180deg, #E7EAEF 0%, #E7EAEF 10%, #E3E6EC 20%, #DADDE3 30%, #D8DBE1 40%, #D6D9DF 50%, #D0D3D8 60%, #CBCED3 70%, #C8CBD0 80%, #C2C5CA 90%, #B9BCC1 100%)' },
+      'Teal + narandžasta': { teal: true, acc: '#FF6A2B', acct: '#9E3A0C', onacc: '#072B2C', cta: '#FF6A2B', oncta: '#072B2C', ink: '#0B3B3C', sbg: '#FAF3E6', bd1: '#EADFC9', bd2: '#F0E7D6', bd3: '#DCCFB4', mut: '#4A5F5E', mut2: '#3D5150', mut3: '#566A69', dmut: '#B3CBC6', dmut2: '#C6D8D3', dtext: '#EEF3F0', dmut3: '#93AEA8', dacc: '#FF6A2B', dline: '#1F5556', soft: '#FF6A2B',
+        hdrBg: 'rgba(241, 227, 200, 0.88)',
+        heroBg: 'linear-gradient(180deg, #F1E3C8 0%, #F1E3C8 10%, #EFE1C6 20%, #E8DAC0 30%, #E6D9BF 40%, #E4D7BE 50%, #E0D3B9 60%, #DCCFB6 70%, #D9CDB4 80%, #D5C8B0 90%, #CEC2AB 100%)' }
+,
+      'Teal + koral': { teal: true, cardBg: '#234E4B', cardText: '#FFFFFF', cardMut: '#CBDAD6', cardBd: '#234E4B', cardLine: '#3A6461', cardEye: '#F4A189', cardDot: '#EC6745', chipBg: 'rgba(255,255,255,0.1)', chipFg: '#F4A189', svcChipBg: '#234E4B', svcChipFg: '#F4A189', acc: '#EC6745', acct: '#B4432B', onacc: '#0E2726', cta: '#EC6745', oncta: '#0E2726', ink: '#234E4B', sbg: '#F3ECE9', bd1: '#E8DFDB', bd2: '#EEE6E2', bd3: '#DACFCA', mut: '#4F5F5D', mut2: '#435351', mut3: '#5C6B69', dmut: '#B9CCC8', dmut2: '#CBDAD6', dtext: '#F1F5F3', dmut3: '#9DB4AF', dacc: '#F4A189', dline: '#3A6461', soft: '#EC6745',
+        hdrBg: 'rgba(243, 236, 233, 0.88)',
+        heroBg: 'linear-gradient(180deg, #F3ECE9 0%, #F3ECE9 15%, #EEE5E1 45%, #E8DED9 75%, #E1D6D0 100%)' }
+    };
+    const th = THEMES[this.props.tema] || THEMES['Teal + narandžasta'];
+    // Navy verzija: boja dugmadi se bira u Tweaks (Amber je zadana).
+    const CTA = { 'Amber': '#FFA400', 'Mandarina': '#FF8A00', 'Šafran': '#E3A62F' };
+    if (!th.teal) th.cta = CTA[this.props.dugmad] || CTA['Amber'];
+    const acc = th.acc, ink = 'var(--ink)', line = 'var(--bd3)';
+    const tint = 'color-mix(in srgb, ' + acc + ' 13%, #ffffff)';
+    const open = s.menu;
+    const isStart = s.path === 'start';
+    // Izvana (kartice, CTA): upitnik počinje od pitanja 1 s već označenim izborom.
+    const go = (path) => () => this.setState({ path, picked: [], q3: null, step: 1, menu: false });
+    // Unutar upitnika: izbor na pitanju 1 vodi na pitanje 2.
+    const choose = (path) => () => this.setState({ path, picked: s.path === path ? s.picked : [], q3: null, step: 2 });
+    const qSel = (path) => (s.path === path ? { qBorder: acc, qBg: tint, qPressed: 'true' } : { qBorder: line, qBg: '#FFFFFF', qPressed: 'false' });
+    const serviceList = isStart
+      ? ['Registracija firme', 'Izbor računovodstva', 'Poslovni račun u banci', 'Domena i e-mail', 'Web stranica', 'Javni pozivi i poticaji', 'Ne znam još — trebam savjet']
+      : ['SEO optimizacija', 'Web shop', 'Nova web stranica', 'AI optimizacija procesa', 'Javni pozivi i poticaji', 'Zamjena banke', 'Ulazak u sistem PDV-a', 'Promjena računovodstva', 'Google profil i oglasi'];
+    const q3List = isStart ? ['Odmah', 'Za 1–3 mjeseca', 'Još istražujem'] : ['Samo ja', '2–10', '11–50', 'Više od 50'];
+    const pill = (on) => ({ border: on ? acc : line, bg: on ? acc : '#FFFFFF', color: on ? 'var(--onacc)' : ink, pressed: on ? 'true' : 'false', selected: on });
+    const first = (s.name || '').trim().split(' ')[0];
+    const when = { 'Prijepodne': 'prijepodne', 'Poslijepodne': 'poslijepodne', 'Bilo kada': 'u toku radnog dana' }[s.time];
+    const menuList = [
+      { label: 'Za nove firme', href: '#startup' },
+      { label: 'Za postojeće firme', href: '#firme' },
+      { label: 'AI optimizacija', href: '#ai' },
+      { label: 'O nama', href: '#o-nama' },
+      { label: 'Česta pitanja', href: '#pitanja' }
+    ];
+    const d = (i) => (open ? (0.28 + i * 0.045).toFixed(3) + 's' : '0s');
+    return {
+      t: Object.assign({ tint, cardBg: '#FFFFFF', cardText: 'var(--ink)', cardMut: 'var(--mut)', cardBd: 'var(--bd1)', cardLine: 'var(--bd2)', cardEye: 'var(--acct)', cardDot: 'var(--acc)', chipBg: tint, chipFg: 'var(--acct)', svcChipBg: tint, svcChipFg: 'var(--acct)' }, th), isTeal: th.teal, isNavy: !th.teal,
+      // morph meni
+      toggleMenu: () => this.setState({ menu: !open }),
+      closeMenu: () => this.setState({ menu: false }),
+      menuExpanded: open ? 'true' : 'false',
+      menuLabel: open ? 'Zatvori' : 'Meni',
+      navW: open ? 'min(92vw, 23rem)' : '7.25rem',
+      navR: open ? '26px' : '21px',
+      navShadow: open ? '0 30px 70px -24px rgba(13,27,46,.45)' : '0 0 0 rgba(0,0,0,0)',
+      navPad: open ? '6px' : '0px',
+      pillBg: open ? '#FFFFFF' : 'transparent',
+      navRows: open ? '1fr' : '0fr',
+      navRowsDelay: open ? '.08s' : '0s',
+      navVis: open ? 'visible' : 'hidden',
+      l1Top: open ? '4px' : '0px', l1Rot: open ? '45deg' : '0deg',
+      l2Top: open ? '4px' : '8px', l2Rot: open ? '-45deg' : '0deg',
+      ovOp: open ? '1' : '0', ovPe: open ? 'auto' : 'none',
+      menuItems: menuList.map((m, i) => Object.assign({}, m, { op: open ? '1' : '0', ty: open ? '0px' : '12px', delay: d(i) })),
+      menuFootOp: open ? '1' : '0', menuFootTy: open ? '0px' : '12px', menuFootDelay: d(menuList.length),
+      pickStart: go('start'), pickFirm: go('firma'),
+      paths: [
+        { isStart: true, isFirm: false, eyebrow: 'Za nove poduzetnike', title: 'Otvaram biznis', text: 'Imam ideju ili sam pred registracijom firme.', cta: 'Krenite odavde', hint: '+ još 4 usluge',
+          items: [{ t: 'Pravna forma i registracija firme' }, { t: 'Računovodstvo' }, { t: 'Poslovni račun u banci' }],
+          more: [{ t: 'Domena i profesionalni e-mail' }, { t: 'Web stranica' }, { t: 'Javni pozivi i poticaji za nove firme' }, { t: 'Ulazak u sistem PDV-a' }], pick: go('start'), choose: choose('start'), ...qSel('start') },
+        { isStart: false, isFirm: true, eyebrow: 'Za firme koje već rade', title: 'Imam postojeći biznis', text: 'Firma radi — želim rasti ili uštedjeti vrijeme.', cta: 'Pogledajmo šta može bolje', hint: '+ još 4 usluge',
+          items: [{ t: 'SEO i vidljivost na Googleu' }, { t: 'Web shop ili nova stranica' }, { t: 'AI optimizacija procesa' }],
+          more: [{ t: 'Prijava na javne pozive i poticaje' }, { t: 'Zamjena banke' }, { t: 'Ulazak u sistem PDV-a' }, { t: 'Prelazak na novo računovodstvo' }], pick: go('firma'), choose: choose('firma'), ...qSel('firma') }
+      ],
+      pains: [
+        { n: '01', t: 'Ne znate odakle početi', d: 'D.o.o. ili obrt? Koji papiri, kojim redom i kod koga? Svaki savjet koji dobijete je drugačiji.' },
+        { n: '02', t: 'Šalter po šalter', d: 'Notar, registracija, porezna, banka — svako traži nešto drugo, a jedna greška Vas vraća na početak.' },
+        { n: '03', t: 'Pet ljudi, pet priča', d: 'Računovođa, banka, web dizajner, hosting… Cijelu sliku vidite samo Vi — i na Vama je da sve složite.' }
+      ],
+      steps: [
+        { n: '01', t: 'Pravna forma', d: 'D.o.o., obrt ili samostalna djelatnost — biramo ono što odgovara Vašem planu i porezima.' },
+        { n: '02', t: 'Registracija firme', d: 'Pripremamo dokumentaciju i pratimo predmet dok rješenje ne bude u Vašim rukama.' },
+        { n: '03', t: 'Računovodstvo', d: 'Povezujemo Vas s provjerenim računovodstvom koje odgovara Vašoj djelatnosti.' },
+        { n: '04', t: 'Račun u banci', d: 'Poslovni račun bez suvišnih krugova — znamo šta banka traži.' },
+        { n: '05', t: 'Domena i e-mail', d: 'Domena .ba ili .com i profesionalni e-mail s imenom Vaše firme.' },
+        { n: '06', t: 'Web stranica', d: 'Jasna i brza stranica koja kupcima kaže ko ste i kako do Vas.' }
+      ],
+      signals: [
+        { t: 'Previše vremena odlazi na papirologiju i ručni unos podataka.' },
+        { t: 'Kupci Vas ne pronalaze na Googleu, ili Vas nađu tek poslije konkurencije.' },
+        { t: 'Web stranica je zastarjela i ne donosi upite.' },
+        { t: 'Banka ili računovodstvo Vas više koštaju nego što pomažu.' },
+        { t: 'Propuštate javne pozive i poticaje za koje biste mogli aplicirati.' },
+        { t: 'Približavate se pragu za PDV i niste sigurni šta to znači za Vas.' }
+      ],
+      aiItems: [
+        { t: 'Fakture i podsjetnici za naplatu', d: 'Izdaju se i šalju sami, bez ručnog kucanja.' },
+        { t: 'AI asistent za upite kupaca', d: 'Odgovara na webu, e-mailu i Viberu, i noću.' },
+        { t: 'Izvještaji bez Excel maratona', d: 'Prodaja, troškovi i naplata spremni svako jutro.' },
+        { t: 'Obrada dokumenata', d: 'Ponude, ugovori i nalozi iz šablona za par minuta.' }
+      ],
+      services: [
+        { n: '01', t: 'SEO optimizacija', p1: 'M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0', p2: 'm21 21-4.3-4.3', p3: 'M8 11h6', d: 'Da Vas kupci nađu na Googleu kad traže ono što prodajete — u Vašem gradu i šire.' },
+        { n: '02', t: 'Web shop', p1: 'M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z', p2: 'M3 6h18', p3: 'M16 10a4 4 0 0 1-8 0', d: 'Online prodaja s plaćanjem karticom ili pouzećem, dostavom i pregledom narudžbi.' },
+        { n: '03', t: 'Nova ili obnovljena web stranica', p1: 'M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z', p2: 'M8 21h8', p3: 'M12 17v4', d: 'Brza, moderna stranica koja radi na mobitelu i donosi upite.' },
+        { n: '04', t: 'Javni pozivi i poticaji', p1: 'M3 22h18', p2: 'M6 18v-7M10 18v-7M14 18v-7M18 18v-7', p3: 'M12 2 20 7H4z', d: 'Pratimo vladine i druge javne pozive, provjerimo da li ispunjavate uslove i pripremimo prijavu.' },
+        { n: '05', t: 'Zamjena banke', p1: 'M8 3 4 7l4 4', p2: 'M4 7h16', p3: 'm16 21 4-4-4-4M20 17H4', d: 'Uporedimo uslove i provedemo prelazak na banku koja Vam više odgovara — bez zastoja u plaćanjima.' },
+        { n: '06', t: 'Ulazak u sistem PDV-a', p1: 'M19 5 5 19', p2: 'M9 6.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0', p3: 'M20 17.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0', d: 'Registracija za PDV i prilagođavanje faktura, cijena i knjigovodstva — na vrijeme i bez iznenađenja.' },
+        { n: '07', t: 'Google profil i lokalna vidljivost', p1: 'M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0', p2: 'M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0', p3: '', d: 'Uređen Google profil, mape i recenzije — dobar prvi utisak prije prvog klika.' },
+        { n: '08', t: 'Oglašavanje na mrežama i Googleu', p1: 'm3 11 18-5v12L3 14v-3z', p2: 'M11.6 16.8a3 3 0 1 1-5.8-1.6', p3: '', d: 'Kampanje s jasnim budžetom i mjesečnim izvještajem šta su donijele.' },
+        { n: '09', t: 'Prelazak na novo računovodstvo', p1: 'M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z', p2: 'M8 6h8', p3: 'M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01', d: 'Organizujemo predaju dokumentacije bez prekida u poslovanju.' }
+      ],
+      quotes: [
+        { q: '[Izjava klijenta: 1–2 rečenice o tome šta je BizPoint riješio — npr. koliko je brzo firma otvorena.]', n: '[Ime i prezime]', f: '[Firma, grad]' },
+        { q: '[Izjava klijenta koji već ima firmu: šta se promijenilo nakon saradnje — SEO, web shop ili automatizacija.]', n: '[Ime i prezime]', f: '[Firma, grad]' },
+        { q: '[Izjava klijenta iz dijaspore ili drugog entiteta — da se vidi da radite u cijeloj BiH.]', n: '[Ime i prezime]', f: '[Firma, grad]' }
+      ],
+      faq: [
+        { q: 'Koliko traje otvaranje firme?', a: 'Zavisi od pravne forme i entiteta u kojem se registrujete. Na prvom razgovoru dobijete plan s rokovima za svaki korak, pa tačno znate šta Vas čeka.' },
+        { q: 'Da li mi treba d.o.o. ili obrt?', a: 'Zavisi od djelatnosti, očekivanog prihoda i toga da li imate partnere. Objasnimo razlike jednostavno i preporučimo formu koja Vam se isplati.' },
+        { q: 'Moram li negdje dolaziti lično?', a: 'Za neke korake, poput ovjere kod notara i otvaranja računa u banci, potrebno je Vaše prisustvo. Sve ostalo pripremamo mi, a Vama kažemo kada i gdje treba doći.' },
+        { q: 'Radite li u cijeloj BiH?', a: 'Da — u Federaciji BiH, Republici Srpskoj i Brčko distriktu.' },
+        { q: 'Možete li pomoći oko javnih poziva i poticaja?', a: 'Da. Pratimo javne pozive, provjerimo da li Vaša firma ispunjava uslove i pripremimo dokumentaciju za prijavu.' },
+        { q: 'Mogu li uzeti samo jednu uslugu?', a: 'Možete. Najpraktičnije je kad više koraka vodimo zajedno, jer koordinator prati sve, a iza njega radi cijeli tim — ali svaku uslugu možete uzeti i zasebno.' },
+        { q: 'Šta konkretno radi AI optimizacija?', a: 'Pronađemo poslove koji se u Vašoj firmi ponavljaju — fakture, odgovori kupcima, izvještaji, dokumenti — i automatizujemo ih alatima koje Vaš tim lako koristi.' }
+      ],
+      isStep1: s.step === 1, isStep2: s.step === 2, isStep3: s.step === 3, isStep4: s.step === 4, isStep5: s.step === 5,
+      showProgress: s.step < 5, showNav: (s.step > 1 && s.step < 5) || (s.step === 1 && !!s.path), showBack: s.step > 1,
+      stepLabel: s.step < 4 ? 'Pitanje ' + s.step + ' od 3' : 'Još samo kontakt',
+      bars: [1, 2, 3, 4].map((i) => ({ bg: i <= s.step ? acc : 'var(--bd1)' })),
+      serviceOpts: serviceList.map((label) => {
+        const on = s.picked.indexOf(label) > -1;
+        return Object.assign({ label }, pill(on), { toggle: () => this.setState({ picked: on ? s.picked.filter((x) => x !== label) : s.picked.concat(label) }) });
+      }),
+      q3Title: isStart ? 'Kada planirate krenuti?' : 'Koliko ljudi radi u firmi?',
+      q3Opts: q3List.map((label) => {
+        const on = s.q3 === label;
+        return { label, border: on ? acc : line, bg: on ? tint : '#FFFFFF', pick: () => this.setState({ q3: label, step: 4 }) };
+      }),
+      timeOpts: ['Prijepodne', 'Poslijepodne', 'Bilo kada'].map((label) => Object.assign({ label }, pill(s.time === label), { pick: () => this.setState({ time: label }) })),
+      name: s.name, phone: s.phone,
+      onName: (e) => this.setState({ name: e.target.value }),
+      onPhone: (e) => this.setState({ phone: e.target.value }),
+      step2Disabled: s.picked.length === 0,
+      step4Disabled: s.name.trim().length < 2 || s.phone.replace(/\D/g, '').length < 6,
+      next: () => this.setState({ step: s.step + 1 }),
+      back: () => this.setState({ step: Math.max(1, s.step - 1) }),
+      submit: () => this.setState({ step: 5 }),
+      reset: () => this.setState({ step: 1, path: null, picked: [], q3: null, name: '', phone: '', time: 'Bilo kada' }),
+      thanks: first ? 'Hvala, ' + first + '!' : 'Hvala!',
+      callLine: 'Nazvat ćemo Vas na ' + (s.phone || 'Vaš broj') + ' ' + when + '.',
+      pathLabel: isStart ? 'Otvaram biznis' : 'Postojeći biznis',
+      servicesText: s.picked.join(', '),
+      q3Short: isStart ? 'Početak' : 'Broj zaposlenih',
+      q3Answer: s.q3 || '—'
+    };
+  }
+}
+</script>
+<script>window.DC_PROPS = {"tema":"Teal + narandžasta","dugmad":"Amber"};</script>
+<script>
+(function () {
+  var fns = [];
+  function esc(v) { return String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function look(p, scope) {
+    p = p.trim(); if (p === 'true') return true; if (p === 'false') return false;
+    var v = scope; var parts = p.split('.');
+    for (var i = 0; i < parts.length; i++) { if (v == null) return undefined; v = v[parts[i]]; }
+    return v;
+  }
+  function holes(s, scope) {
+    s = s.replace(/\s(on[A-Za-z]+)="\{\{([^}]*)\}\}"/g, function (m, ev, p) {
+      var f = look(p, scope); if (typeof f !== 'function') return '';
+      fns.push(f); return ' data-ev-' + ev.toLowerCase() + '="' + (fns.length - 1) + '"';
+    });
+    s = s.replace(/\sdisabled="\{\{([^}]*)\}\}"/g, function (m, p) { return look(p, scope) ? ' disabled' : ''; });
+    return s.replace(/\{\{([^}]*)\}\}/g, function (m, p) { var v = look(p, scope); return v == null || typeof v === 'function' ? '' : esc(v); });
+  }
+  function render(s, scope) {
+    var out = '';
+    while (true) {
+      var m = s.match(/<sc-(for|if)\b([^>]*)>/);
+      if (!m) { out += holes(s, scope); break; }
+      out += holes(s.slice(0, m.index), scope);
+      var tag = 'sc-' + m[1], i = m.index + m[0].length, depth = 1;
+      var re = new RegExp('<(/?)' + tag + '\\b[^>]*>', 'g'); re.lastIndex = i;
+      var mm;
+      while ((mm = re.exec(s))) { depth += mm[1] ? -1 : 1; if (!depth) break; }
+      var inner = s.slice(i, mm.index), attrs = m[2];
+      if (m[1] === 'for') {
+        var list = look(attrs.match(/list="\{\{([^}]*)\}\}"/)[1], scope) || [];
+        var as = attrs.match(/as="([^"]*)"/)[1];
+        for (var k = 0; k < list.length; k++) { var sc = Object.create(scope); sc[as] = list[k]; out += render(inner, sc); }
+      } else if (look(attrs.match(/value="\{\{([^}]*)\}\}"/)[1], scope)) out += render(inner, scope);
+      s = s.slice(mm.index + mm[0].length);
+    }
+    return out;
+  }
+  function DCLogic(props) { this.props = props; this.state = {}; }
+  DCLogic.prototype.setState = function (x) { Object.assign(this.state, x); schedule(); };
+  window.DCLogic = DCLogic;
+  var Component = (new Function('DCLogic', document.getElementById('dc-logic').textContent + ';return Component'))(DCLogic);
+  var tpl = document.getElementById('dc-tpl').textContent;
+  var root = document.getElementById('dc-root');
+  var comp = new Component(window.DC_PROPS);
+  var queued = false;
+  function schedule() { if (!queued) { queued = true; requestAnimationFrame(function () { queued = false; paint(); }); } }
+  function paint() {
+    fns = [];
+    var html = render(tpl, comp.renderVals());
+    var next = document.createElement('div'); next.id = 'dc-root'; next.innerHTML = html;
+    morphdom(root, next, { onBeforeElUpdated: function (from, to) { if (from.tagName === 'DETAILS') to.open = from.open; return true; } });
+  }
+  function delegate(type, attr) {
+    root.addEventListener(type, function (e) {
+      var el = e.target.closest('[' + attr + ']'); if (!el || !root.contains(el)) return;
+      var f = fns[+el.getAttribute(attr)]; if (f) f(e);
+    });
+  }
+  delegate('click', 'data-ev-onclick');
+  delegate('input', 'data-ev-onchange');
+  paint();
+})();
+</script>
+</body>
+</html>
